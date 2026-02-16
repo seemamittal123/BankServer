@@ -1,0 +1,243 @@
+[
+  {
+    "sno": 1,
+    "name": "Amit Sharma",
+    "accountType": "Savings",
+    "amountCredit": 25000
+  },
+ 
+  {
+    "sno": 2,
+    "name": "Neha Verma",
+    "accountType": "Current",
+    "amountCredit": 120000
+  },
+  {
+    "sno": 3,
+    "name": "Rahul Mehta",
+    "accountType": "Savings",
+    "amountCredit": 34000
+  },
+  {
+    "sno": 4,
+    "name": "Priya Singh",
+    "accountType": "Salary",
+    "amountCredit": 56000
+  },
+  {
+    "sno": 5,
+    "name": "Karan Patel",
+    "accountType": "Current",
+    "amountCredit": 98000
+  },
+  {
+    "sno": 6,
+    "name": "Anjali Gupta",
+    "accountType": "Savings",
+    "amountCredit": 41000
+  },
+  {
+    "sno": 7,
+    "name": "Rohit Jain",
+    "accountType": "Salary",
+    "amountCredit": 150000
+  },
+  {
+    "sno": 8,
+    "name": "Sneha Kapoor",
+    "accountType": "Savings",
+    "amountCredit": 29000
+  },
+  {
+    "sno": 9,
+    "name": "Vikas Yadav",
+    "accountType": "Current",
+    "amountCredit": 87000
+  },
+  {
+    "sno": 10,
+    "name": "Pooja Malhotra",
+    "accountType": "Salary",
+    "amountCredit": 62000
+  },
+  {
+    "sno": 11,
+    "name": "Arjun Nair",
+    "accountType": "Savings",
+    "amountCredit": 33000
+  },
+  {
+    "sno": 12,
+    "name": "Ritu Saxena",
+    "accountType": "Salary",
+    "amountCredit": 140000
+  },
+  {
+    "sno": 13,
+    "name": "Manish Kumar",
+    "accountType": "Current",
+    "amountCredit": 91000
+  },
+  {
+    "sno": 14,
+    "name": "Kavita Joshi",
+    "accountType": "Savings",
+    "amountCredit": 27000
+  },
+  {
+    "sno": 15,
+    "name": "Deepak Rana",
+    "accountType": "Salary",
+    "amountCredit": 58000
+  },
+  {
+    "sno": 16,
+    "name": "Nidhi Chawla",
+    "accountType": "Savings",
+    "amountCredit": 36000
+  },
+  {
+    "sno": 17,
+    "name": "Suresh Iyer",
+    "accountType": "Salary",
+    "amountCredit": 165000
+  },
+  {
+    "sno": 18,
+    "name": "Ayesha Khan",
+    "accountType": "Current",
+    "amountCredit": 104000
+  },
+  {
+    "sno": 19,
+    "name": "Mohit Bansal",
+    "accountType": "Savings",
+    "amountCredit": 31000
+  },
+  {
+    "sno": 20,
+    "name": "Simran Kaur",
+    "accountType": "Salary",
+    "amountCredit": 60000
+  },
+  {
+    "sno": 21,
+    "name": "Rakesh Malviya",
+    "accountType": "Savings",
+    "amountCredit": 42000
+  },
+  {
+    "sno": 22,
+    "name": "Isha Bhatia",
+    "accountType": "Salary",
+    "amountCredit": 65000
+  },
+  {
+    "sno": 23,
+    "name": "Nitin Agarwal",
+    "accountType": "Current",
+    "amountCredit": 98000
+  },
+  {
+    "sno": 24,
+    "name": "Swati Kulkarni",
+    "accountType": "Savings",
+    "amountCredit": 30000
+  },
+  {
+    "sno": 25,
+    "name": "Alok Mishra",
+    "accountType": "Savings",
+    "amountCredit": 175000
+  },
+  {
+    "sno": 26,
+    "name": "Meenal Arora",
+    "accountType": "Savings",
+    "amountCredit": 39000
+  },
+  {
+    "sno": 27,
+    "name": "Harsh Vardhan",
+    "accountType": "Current",
+    "amountCredit": 112000
+  },
+  {
+    "sno": 28,
+    "name": "Payal Sethi",
+    "accountType": "Salary",
+    "amountCredit": 54000
+  },
+  {
+    "sno": 29,
+    "name": "Sanjay Khanna",
+    "accountType": "Salary",
+    "amountCredit": 160000
+  },
+  {
+    "sno": 30,
+    "name": "Rina Dutta",
+    "accountType": "Savings",
+    "amountCredit": 28000
+  },
+  {
+    "sno": 31,
+    "name": "Akash Choudhary",
+    "accountType": "Current",
+    "amountCredit": 89000
+  },
+  {
+    "sno": 32,
+    "name": "Tanvi Deshpande",
+    "accountType": "Savings",
+    "amountCredit": 35000
+  },
+  {
+    "sno": 33,
+    "name": "Pankaj Tiwari",
+    "accountType": "Salary",
+    "amountCredit": 61000
+  },
+  {
+    "sno": 34,
+    "name": "Farhan Ali",
+    "accountType": "savings",
+    "amountCredit": 190000
+  },
+  {
+    "sno": 35,
+    "name": "Shilpa Menon",
+    "accountType": "Savings",
+    "amountCredit": 32000
+  },
+  {
+    "sno": 36,
+    "name": "Gaurav Saxena",
+    "accountType": "Current",
+    "amountCredit": 101000
+  },
+  {
+    "sno": 37,
+    "name": "Kriti Oberoi",
+    "accountType": "Salary",
+    "amountCredit": 57000
+  },
+  {
+    "sno": 38,
+    "name": "Anand Pillai",
+    "accountType": "Savings",
+    "amountCredit": 44000
+  },
+  {
+    "sno": 39,
+    "name": "Yogesh Pawar",
+    "accountType": "Savings",
+    "amountCredit": 155000
+  },
+  {
+    "sno": 40,
+    "name": "Nandita Roy",
+    "accountType": "Savings",
+    "amountCredit": 29500
+  }
+]

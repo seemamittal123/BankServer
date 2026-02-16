@@ -1,0 +1,22 @@
+.header-outer {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.247);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+  height: 70px;
+}
+.header .right-section {
+  display: flex;
+  align-items: center;
+}
+.header .right-section li {
+  padding: 10px;
+}
+
+.header .left-section h1 {
+  font-weight: 600;
+  font-size: 20px;
+}

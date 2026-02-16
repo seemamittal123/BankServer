@@ -1,0 +1,132 @@
+.login-box {
+  display: flex;
+  gap: 50px;
+  width: 100%;
+  height: 508px;
+}
+.img-section {
+  width: 50%;
+  background-image: url("../assets/bg-img.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 20px;
+  position: relative;
+}
+.cover {
+  background-color: black;
+  opacity: 0.5;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  top: 0;
+}
+.img-section .text-section {
+  position: absolute;
+  bottom: 0;
+  padding: 30px 20px;
+}
+.img-section p {
+  line-height: 30px;
+}
+.img-section h2 {
+  font-size: 42px;
+}
+.login-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 40px;
+  width: 45%;
+}
+
+.login-section h2 {
+  font-size: 24px;
+  color: orange;
+  font-weight: 600;
+}
+
+.form {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.611);
+  border-radius: 20px;
+  padding: 35px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.form a {
+  color: red;
+  font-size: 14px;
+  text-align: right;
+}
+.input-box {
+  display: flex;
+  align-items: center;
+}
+.input-box svg {
+  margin-bottom: 5px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+.form .input-wrapper p {
+  color: red;
+  font-size: 12px;
+  position: absolute;
+  bottom: -20px;
+}
+.form .btn {
+  color: white;
+  height: 45px;
+  border-radius: 5px;
+  background-color: rgb(255, 166, 0);
+}
+.main-section {
+  background-color: #ffebc7;
+}
+.delete-model {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.83);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  color: white;
+}
+.delete-model .model-text-section {
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgb(57, 56, 56);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.delete-model .model-text-section button {
+  width: 100px;
+  height: 45px;
+  border-radius: 5px;
+  margin: 10px;
+  background-color: rgb(255, 166, 0);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
